@@ -1,0 +1,15 @@
+# Kaggle competition data — do not redistribute
+**/*.csv
+**/*.zip
+irrigation_need/sample_data/
+
+# Generated artifacts
+**/oof_*.np[yz]
+**/test_*.np[yz]
+**/submission*.csv
+
+# Logs & training telemetry
+**/*_run.log
+**/catboost_info/
+**/__pycache__/
+.claude/
